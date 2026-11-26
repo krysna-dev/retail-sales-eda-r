@@ -1,7 +1,6 @@
-# retail-sales-eda-r
-Exploratory Data Analysis of 302K+ retail transactions in R (data cleaning, KPIs, and ggplot2 insights).
-
 # Retail Sales & Customer Satisfaction Exploratory Data Analysis (R)
+retail-sales-eda-r
+Exploratory Data Analysis of 302K+ retail transactions in R (data cleaning, KPIs, and ggplot2 insights).
 
 ## Project Overview
 An end-to-end Exploratory Data Analysis (EDA) of **302,010 retail transactions** (`30` columns) conducted in **R** (`data.table`, `dplyr`, `ggplot2`, `scales`). The goal of this project is to clean raw transactional data, calculate core business KPIs, and uncover actionable insights across seasonality, customer segments, product brands, shipping, and payment channels.
