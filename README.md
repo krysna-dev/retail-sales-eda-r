@@ -1,4 +1,4 @@
-# Retail Sales & Customer Satisfaction Exploratory Data Analysis (R)
+## Retail Sales & Customer Satisfaction Exploratory Data Analysis (R)
 retail-sales-eda-r
 Exploratory Data Analysis of 302K+ retail transactions in R (data cleaning, KPIs, and ggplot2 insights).
 
