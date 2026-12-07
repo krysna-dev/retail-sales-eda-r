@@ -7,7 +7,7 @@ An end-to-end Exploratory Data Analysis (EDA) of **302,010 retail transactions**
 
 > **Notebook:** View the full cleaned R code and outputs in [`Retail_Sales_EDA_R.ipynb`](Retail_Sales_EDA_R.ipynb).
 
----
+--
 
 ## Data Cleaning & Validation
 * **Raw Dataset:** `302,010` rows × `30` columns (`retail_data.csv`)
