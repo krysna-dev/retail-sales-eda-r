@@ -8,7 +8,7 @@ An end-to-end Exploratory Data Analysis (EDA) of **302,010 retail transactions**
 
 --
 
-## Data Cleaning & Validation
+### Data Cleaning & Validation
 * **Raw Dataset:** `302,010` rows × `30` columns (`retail_data.csv`)
 * **Cleaning Steps:**
   * Removed `7` exact duplicate rows (`distinct()`) and incomplete records containing missing values (`na.omit()`).
